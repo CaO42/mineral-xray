@@ -1,0 +1,19 @@
+{
+  "key.categories.mineralxray": "矿物透视",
+  "key.mineralxray.toggle_ore_xray": "切换矿物透视",
+  "key.mineralxray.toggle_transparent": "切换透明地形",
+  "message.mineralxray.ore_xray_on": "矿物透视：开",
+  "message.mineralxray.ore_xray_off": "矿物透视：关",
+  "message.mineralxray.transparent_on": "透明地形：开",
+  "message.mineralxray.transparent_off": "透明地形：关",
+  "mineralxray.configuration.scanRadius": "矿物扫描半径",
+  "mineralxray.configuration.scanRadius.tooltip": "开启透视时在玩家周围扫描白名单矿物的半径（方块）",
+  "mineralxray.configuration.rescanIntervalTicks": "重新扫描间隔（tick）",
+  "mineralxray.configuration.rescanIntervalTicks.tooltip": "透视开启时刷新矿物位置的频率",
+  "mineralxray.configuration.transparentModeDefault": "透明地形默认开启",
+  "mineralxray.configuration.transparentModeDefault.tooltip": "进入游戏时是否默认开启透明地形",
+  "mineralxray.configuration.oreWhitelist": "矿物白名单",
+  "mineralxray.configuration.oreWhitelist.tooltip": "方块 ID 或 #标签；透视与透明地形会把这些当作矿物",
+  "gui.mineralxray.whitelist.title": "矿物白名单",
+  "gui.mineralxray.whitelist.empty": "从 JEI 拖入方块。点开关启用/禁用，点 × 删除。"
+}

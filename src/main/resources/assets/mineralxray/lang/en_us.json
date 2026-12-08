@@ -1,0 +1,19 @@
+{
+  "key.categories.mineralxray": "Mineral XRay",
+  "key.mineralxray.toggle_ore_xray": "Toggle Ore X-Ray",
+  "key.mineralxray.toggle_transparent": "Toggle Transparent Terrain",
+  "message.mineralxray.ore_xray_on": "Ore X-Ray: ON",
+  "message.mineralxray.ore_xray_off": "Ore X-Ray: OFF",
+  "message.mineralxray.transparent_on": "Transparent Terrain: ON",
+  "message.mineralxray.transparent_off": "Transparent Terrain: OFF",
+  "mineralxray.configuration.scanRadius": "Ore scan radius",
+  "mineralxray.configuration.scanRadius.tooltip": "Blocks around the player scanned for whitelisted ores",
+  "mineralxray.configuration.rescanIntervalTicks": "Rescan interval (ticks)",
+  "mineralxray.configuration.rescanIntervalTicks.tooltip": "How often ore positions are refreshed while x-ray is on",
+  "mineralxray.configuration.transparentModeDefault": "Transparent mode default",
+  "mineralxray.configuration.transparentModeDefault.tooltip": "Start with transparent terrain enabled",
+  "mineralxray.configuration.oreWhitelist": "Ore whitelist",
+  "mineralxray.configuration.oreWhitelist.tooltip": "Block ids or #tags that ore x-ray / transparent mode treat as minerals",
+  "gui.mineralxray.whitelist.title": "Ore Whitelist",
+  "gui.mineralxray.whitelist.empty": "Drag blocks from JEI. Toggle □ to enable/disable. × removes."
+}
